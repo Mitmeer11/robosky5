@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>roboSky — Родительский контроль</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="#">
+          <span class="brand__tag">технология безопасности</span>
+          <img class="brand__img" src="assets/logo.png" alt="robosky">
+        </a>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="tel:+79999999999" class="nav__link">+7999 999 99 99</a></li>
+            <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+          </ul>
+          <a href="#cta" class="button button--ghost">
+            <span>Подключиться</span>
+            <span class="button__icon" aria-hidden="true"></span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__left">
+            <h1 class="hero__title">
+              <span class="hero__row">Защитите <span class="accent-violet">детей</span></span>
+              <span class="hero__row">от нежелательного</span>
+              <span class="hero__row accent-gold">контента</span>
+            </h1>
+            <img src="assets/hero-underline.png" alt="" class="hero__underline" aria-hidden="true">
+            <p class="hero__subtitle">Это инновационное решение, которое поможет вам обеспечить безопасность и благополучие ваших детей в Интернете</p>
+            <div class="hero__actions">
+              <a href="#cta" class="button button--primary button--xl">
+                <span class="button__icon button__icon--invert" aria-hidden="true"></span>
+                <span>30 дней бесплатно</span>
+              </a>
+              <div class="hero__note">далее 100 рублей в месяц</div>
+            </div>
+          </div>
+          <div class="hero__right">
+            <div class="hero__image">
+              <div class="hero__circle">
+                <div class="hero__bg"></div>
+              </div>
+              <img class="hero__photo" src="assets/hero-figure.png" alt="Ребенок со смартфоном" loading="eager">
+              <div class="hero__badges" aria-hidden="true">
+                <div class="hero__badge hero__badge--youtube"></div>
+                <div class="hero__badge hero__badge--game"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="about">
+        <div class="container">
+          <div class="title-wrap"><img src="assets/title-features.png" alt="Родительский контроль Robosky" class="title-img"></div>
+          <div class="cards">
+            <article class="card card--blue">
+              <div class="card__icon"></div>
+              <div class="card__text">
+                <h3 class="card__title">Защита от нежелательного контента</h3>
+                <p class="card__desc">Ограничите доступ к небезопасным сайтам и контенту</p>
+              </div>
+            </article>
+            <article class="card card--violet">
+              <div class="card__text">
+                <h3 class="card__title">Контроль времени онлайн</h3>
+                <p class="card__desc">Устанавливайте временные ограничения на использование интернета</p>
+              </div>
+              <div class="card__icon"></div>
+            </article>
+            <article class="card card--yellow">
+              <div class="card__text">
+                <h3 class="card__title">Удобство настройки</h3>
+                <p class="card__desc">Наш сервис легко настраивается и понятен даже всем пользователям</p>
+              </div>
+              <div class="card__icon"></div>
+            </article>
+            <article class="card card--gold">
+              <div class="card__text">
+                <h3 class="card__title">Постоянная поддержка</h3>
+                <p class="card__desc">Наша команда готова помочь вам в любое время с любыми вопросами</p>
+              </div>
+              <div class="card__icon"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="how">
+        <div class="container how__grid how__grid--v2">
+          <div class="title-wrap"><img src="assets/title-how.png" alt="Универсальное решение для защиты детей в цифровом мире" class="title-img"></div>
+          <div class="howv2">
+            <div class="howv2__left">
+              <div class="howv2__photo"></div>
+              <div class="howv2__tile howv2__tile--chat">
+                <div class="howv2__bubble"></div>
+              </div>
+              <div class="howv2__tile howv2__tile--yt">
+                <div class="howv2__yt"></div>
+              </div>
+            </div>
+            <div class="howv2__right">
+              <div class="howv2__item">
+                <div class="howv2__num">1</div>
+                <div class="howv2__text">
+                  <h3>Отслеживание действий и времени пользования в сети</h3>
+                  <p>Контролируйте кол-во проведенного ребенком времени и действий в интернете</p>
+                </div>
+              </div>
+              <div class="howv2__item">
+                <div class="howv2__num">2</div>
+                <div class="howv2__text">
+                  <h3>Блокировка контента</h3>
+                  <p>Блокирование нежелательного контента для защиты детей в интернете</p>
+                </div>
+              </div>
+              <div class="howv2__item">
+                <div class="howv2__num">3</div>
+                <div class="howv2__text">
+                  <h3>Цифровая грамотность</h3>
+                  <p>Развитие навыков цифрового поведения и привычки не злоупотреблять экранным временем</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="noapp">
+        <div class="container noapp__grid">
+          <div class="noapp__text">
+            <div class="title-wrap"><img src="assets/title-noapp.png" alt="Не нужно устанавливать никаких приложений" class="title-img"></div>
+            <p class="noapp__desc">Не тратьте время на загрузку приложения – начните пользоваться этой удобной функцией прямо сейчас, не покидая свою любимую онлайн среду</p>
+          </div>
+          <div class="noapp__image"></div>
+        </div>
+      </section>
+
+      <section class="cta-band" id="cta">
+        <div class="cta-band__bg" aria-hidden="true"></div>
+        <div class="container cta-band__inner">
+          <div class="cta-band__text">
+            <h2 class="cta-band__title">Не откладывайте заботу <br>о безопасности вашего ребенка</h2>
+            <p class="cta-band__subtitle">Семейное благополучие начинается здесь</p>
+          </div>
+          <a href="#form" class="button button--light button--xl">
+            <span class="button__icon" aria-hidden="true"></span>
+            <span>30 дней бесплатно</span>
+          </a>
+          <div class="cta-band__image" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="ages">
+        <div class="container">
+          <h2 class="section-title section-title--center">Подходящая защита <br>для любого возраста</h2>
+          <div class="ages__grid">
+            <article class="age age--kids">
+              <h3 class="age__title">До 6 лет</h3>
+              <ul class="age__list">
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Безопасный поиск на YouTube</li>
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Ограничения времени</li>
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Образовательные приложения</li>
+              </ul>
+            </article>
+            <article class="age age--juniors">
+              <h3 class="age__title">6-12 лет</h3>
+              <ul class="age__list">
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Религия</li>
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Файлообменники и сайты</li>
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Файлообменники и сайты</li>
+              </ul>
+            </article>
+            <article class="age age--teens">
+              <h3 class="age__title">12-18 лет</h3>
+              <ul class="age__list">
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Форум и блоги</li>
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">СМИ</li>
+                <li class="age__item"><img src="assets/icon-check.png" alt="" class="age__check">Доски объявлений</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="lead">
+        <div class="container lead__grid">
+          <div class="lead__left">
+            <div class="lead__hash-wrap">
+              <h2 class="lead__hash">#ПОДЛКЮЧАЙСЯ</h2>
+              <img class="lead__emoji" src="assets/emoji-clap.png" alt="" aria-hidden="true">
+            </div>
+            <p class="lead__title">Мы не следим за детьми, мы их оберегаем и защищаем</p>
+          </div>
+          <form class="lead__form" id="form" action="#" method="post">
+            <label class="input">
+              <input type="text" name="name" placeholder="Имя" required>
+            </label>
+            <label class="input">
+              <input type="tel" name="phone" placeholder="Телефон" required>
+            </label>
+            <button type="submit" class="button button--primary">
+              <span class="button__icon button__icon--invert" aria-hidden="true"></span>
+              <span>Подключиться</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a class="brand" href="#">
+          <span class="brand__tag">технология безопасности</span>
+          <img class="brand__img" src="assets/logo.png" alt="robosky">
+        </a>
+        <div class="footer__social">
+          <a class="social social--vk" href="#" aria-label="VK"></a>
+          <a class="social social--telegram" href="#" aria-label="Telegram"></a>
+          <a class="social social--whatsapp" href="#" aria-label="WhatsApp"></a>
+        </div>
+        <a href="#" class="footer__policy">Политика конфиденциальности</a>
+      </div>
+    </footer>
+
+    <!-- Modal: контактная форма -->
+    <div class="modal" id="contact-modal" aria-hidden="true">
+      <div class="modal__overlay" data-close></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+        <button class="modal__close" type="button" aria-label="Закрыть" data-close>×</button>
+        <h3 class="modal__title" id="contact-title">Подключиться</h3>
+        <p class="modal__subtitle">Оставьте свои контакты, и мы свяжемся с вами</p>
+        <form class="modal__form" id="contact-form" novalidate>
+          <label class="input">
+            <input type="text" name="name" id="contact-name" placeholder="Имя" required>
+            <span class="input__error" data-error-for="name"></span>
+          </label>
+          <label class="input">
+            <input type="tel" name="phone" id="contact-phone" placeholder="Телефон" inputmode="tel" required>
+            <span class="input__error" data-error-for="phone"></span>
+          </label>
+          <button type="submit" class="button button--primary">
+            <span class="button__icon button__icon--invert" aria-hidden="true"></span>
+            <span>Подключиться</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+  </html>
+
+
